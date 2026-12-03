@@ -4,16 +4,16 @@ Graduando em Engenharia da Computação pelo Instituto Federal de Ciências, Edu
 
 ## **Sumário de Projetos**
 
-### Banco de dados e tratamento de dados
+### Estatística
 * Estrutura do Nome:
-  * Banco-de-dados_...
-  * **Exemplo**: Banco-de-dados_Pandas_PRF
+  * Estatistica_...
+  * **Exemplo**: Estatistica_Pandas_PRF
 
 
 ### Jogos
 * Estrutura do Nome:
   * Jogo_...
-  * **Exemplo**: Jogo_Campo-Minado_Jogo-em-Python
+  * **Exemplo**: Jogo_Campo-Minado_Pyhton
 
 ## **Contato**
 
