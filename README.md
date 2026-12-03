@@ -7,7 +7,7 @@ Graduando em Engenharia da Computação pelo Instituto Federal de Ciências, Edu
 ### Estatística
 * Estrutura do Nome:
   * Estatistica_...
-  * **Exemplo**: Estatistica_Pandas_PRF
+  * **Exemplo**: Estatistica_Pandas_Limpeza-Tabela-PRF
 
 
 ### Jogos
